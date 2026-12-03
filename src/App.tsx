@@ -152,14 +152,14 @@ export default function App() {
 
       {/* Luxury Bottom Toast */}
       {toast && (
-        <div className="fixed bottom-6 right-6 z-[95] flex items-center gap-4 border border-[#e5c17b]/45 bg-[#120d0e]/95 backdrop-blur-xl px-5 py-3.5 shadow-2xl">
-          <span className="text-xs tracking-[0.12em] text-[#fbf7f0]">
+        <div className="fixed bottom-4 left-4 right-4 sm:left-auto sm:bottom-6 sm:right-6 z-[95] flex items-center justify-between gap-4 border border-[#e5c17b]/45 bg-[#120d0e]/95 backdrop-blur-xl px-5 py-3.5 shadow-2xl">
+          <span className="text-xs tracking-[0.08em] sm:tracking-[0.12em] text-[#fbf7f0]">
             {toast}
           </span>
           <button
             type="button"
             onClick={() => setCartOpen(true)}
-            className="text-[10px] tracking-[0.22em] uppercase text-[#e5c17b] hover:underline cursor-pointer"
+            className="shrink-0 text-[10px] tracking-[0.22em] uppercase text-[#e5c17b] hover:underline cursor-pointer"
           >
             VIEW BAG
           </button>

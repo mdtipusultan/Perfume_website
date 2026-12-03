@@ -171,7 +171,18 @@ export function Navbar({ isLightHero, cartCount, onOpenCart }: NavbarProps) {
               </nav>
             </div>
 
-            <div className="border-t border-white/10 pt-5 space-y-2 text-xs text-white/60">
+            <div className="border-t border-white/10 pt-5 space-y-3 text-xs text-white/60">
+              <a
+                href={`https://wa.me/${BRAND_INFO.whatsappNumber}?text=${encodeURIComponent(
+                  'Assalamu Alaikum Alfaaz BD! I would like to inquire about your fragrances.'
+                )}`}
+                target="_blank"
+                rel="noreferrer"
+                className="w-full inline-flex items-center justify-center gap-2 border border-[#e5c17b]/40 bg-[#e5c17b]/10 py-2.5 text-[10px] tracking-[0.22em] uppercase text-[#e5c17b]"
+              >
+                <MessageCircle className="h-3.5 w-3.5" />
+                <span>WhatsApp Concierge</span>
+              </a>
               <p className="font-serif-luxury italic text-sm text-[#e5c17b]">
                 "{BRAND_INFO.tagline}"
               </p>

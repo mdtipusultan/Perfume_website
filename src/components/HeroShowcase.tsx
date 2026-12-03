@@ -160,7 +160,8 @@ export function HeroShowcase({
         dragElastic={0.18}
         onDragStart={() => setIsDragging(true)}
         onDragEnd={handleDragEnd}
-        className={`absolute inset-x-0 top-0 h-[56svh] sm:h-[62svh] lg:inset-0 lg:h-full z-[2] ${
+        style={{ touchAction: 'pan-y' }}
+        className={`absolute inset-x-0 top-0 h-[54svh] sm:h-[60svh] lg:inset-0 lg:h-full z-[2] ${
           isDragging ? 'cursor-grabbing' : 'cursor-grab'
         }`}
       >
@@ -202,7 +203,7 @@ export function HeroShowcase({
 
       {/* Mobile smooth vertical fade beneath the bottle stage */}
       <div
-        className="pointer-events-none absolute inset-x-0 top-[36svh] sm:top-[42svh] h-[24svh] lg:hidden z-[3] transition-all duration-700"
+        className="pointer-events-none absolute inset-x-0 top-[34svh] sm:top-[40svh] h-[24svh] lg:hidden z-[3] transition-all duration-700"
         style={{
           background: isLight
             ? `linear-gradient(180deg, transparent 0%, ${fragrance.theme.bgVia} 88%, ${fragrance.theme.bgTo} 100%)`
@@ -247,21 +248,79 @@ export function HeroShowcase({
         {/* Top Brand Micro-Tagline Pill */}
         <div className="flex items-center justify-center lg:justify-start">
           <div
-            className={`inline-flex items-center gap-2 rounded-full border px-3.5 py-1 text-[10px] tracking-[0.26em] uppercase backdrop-blur-md transition-colors duration-500 ${
+            className={`inline-flex items-center gap-1.5 sm:gap-2 rounded-full border px-3 sm:px-3.5 py-1 text-[8.5px] sm:text-[10px] tracking-[0.14em] sm:tracking-[0.26em] uppercase backdrop-blur-md transition-colors duration-500 ${
               isLight
-                ? 'border-[#1c150f]/15 bg-[#f7f1e6]/65 text-[#6b4f1d]'
-                : 'border-white/15 bg-black/25 text-[#e5c17b]'
+                ? 'border-[#1c150f]/15 bg-[#f7f1e6]/70 text-[#6b4f1d]'
+                : 'border-white/15 bg-black/30 text-[#e5c17b]'
             }`}
           >
-            <Sparkles className="h-3 w-3" />
+            <Sparkles className="h-3 w-3 shrink-0" />
             <span>Inspired by Sunnah, Expressed in Fragrance</span>
           </div>
         </div>
 
         {/* Center 3-Column Editorial Layout (Left Copy | Open Center for Bottle | Right Notes & Price) */}
-        <div className="my-auto grid grid-cols-1 lg:grid-cols-12 items-end lg:items-center gap-8 py-6">
+        <div className="my-auto grid grid-cols-1 lg:grid-cols-12 items-end lg:items-center gap-8 py-4 lg:py-6">
           {/* LEFT COLUMN: Fragrance Story & CTA */}
-          <div className="pointer-events-auto lg:col-span-4 xl:col-span-4 mt-[40svh] sm:mt-[44svh] lg:mt-0">
+          <div className="pointer-events-auto lg:col-span-4 xl:col-span-4 mt-[35svh] sm:mt-[41svh] lg:mt-0">
+            {/* Mobile-first above-the-fold switcher directly below bottle */}
+            <div className="mb-5 flex items-center justify-between lg:hidden">
+              <div className={`flex items-center gap-1.5 text-[9px] tracking-[0.22em] uppercase ${textMuted}`}>
+                <MoveHorizontal className="h-3 w-3" />
+                <span>SWIPE SCENTS</span>
+              </div>
+              <div className="flex items-center gap-3">
+                <button
+                  type="button"
+                  onClick={handlePrev}
+                  aria-label="Previous Fragrance"
+                  className={`flex h-8 w-8 items-center justify-center rounded-full border backdrop-blur-md transition-colors cursor-pointer ${
+                    isLight
+                      ? 'border-[#1c150f]/25 bg-[#f7f1e6]/50 text-[#1c150f]'
+                      : 'border-white/25 bg-black/35 text-white'
+                  }`}
+                >
+                  <ArrowLeft className="h-3.5 w-3.5" />
+                </button>
+                <div className="flex items-center gap-1.5">
+                  {FRAGRANCES.map((item, idx) => (
+                    <button
+                      key={`m-${item.id}`}
+                      type="button"
+                      onClick={() => goTo(idx)}
+                      aria-label={`View ${item.name}`}
+                      className="py-1 cursor-pointer"
+                    >
+                      <span
+                        className={`block h-1.5 rounded-full transition-all duration-300 ${
+                          idx === activeIndex ? 'w-5' : 'w-1.5 opacity-45'
+                        }`}
+                        style={{
+                          backgroundColor:
+                            idx === activeIndex
+                              ? fragrance.theme.accent
+                              : isLight
+                                ? '#1c150f'
+                                : '#ffffff',
+                        }}
+                      />
+                    </button>
+                  ))}
+                </div>
+                <button
+                  type="button"
+                  onClick={handleNext}
+                  aria-label="Next Fragrance"
+                  className={`flex h-8 w-8 items-center justify-center rounded-full border backdrop-blur-md transition-colors cursor-pointer ${
+                    isLight
+                      ? 'border-[#1c150f]/25 bg-[#f7f1e6]/50 text-[#1c150f]'
+                      : 'border-white/25 bg-black/35 text-white'
+                  }`}
+                >
+                  <ArrowRight className="h-3.5 w-3.5" />
+                </button>
+              </div>
+            </div>
             <AnimatePresence mode="wait" custom={direction}>
               <motion.div
                 key={`left-${fragrance.id}`}
@@ -321,11 +380,11 @@ export function HeroShowcase({
                 </div>
 
                 {/* Actions */}
-                <div className="pt-2 flex flex-wrap items-center gap-3">
+                <div className="pt-2 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3">
                   <button
                     type="button"
                     onClick={() => onDiscover(fragrance)}
-                    className={`group inline-flex items-center gap-3 border px-6 py-3.5 text-[10.5px] font-medium tracking-[0.26em] uppercase backdrop-blur-md transition-all duration-300 cursor-pointer ${
+                    className={`group inline-flex items-center justify-center gap-3 border px-6 py-3.5 text-[10.5px] font-medium tracking-[0.24em] uppercase backdrop-blur-md transition-all duration-300 cursor-pointer ${
                       isLight
                         ? 'border-[#1c150f]/45 bg-[#1c150f] text-[#f8f3eb] hover:bg-[#33271c]'
                         : 'border-white/35 bg-white/10 text-white hover:bg-white hover:text-[#120b0c]'
@@ -338,7 +397,7 @@ export function HeroShowcase({
                   <button
                     type="button"
                     onClick={handleQuickAdd}
-                    className={`inline-flex items-center gap-2 border px-4 py-3.5 text-[10.5px] font-medium tracking-[0.22em] uppercase backdrop-blur-md transition-all duration-300 cursor-pointer ${
+                    className={`inline-flex items-center justify-center gap-2 border px-4 py-3.5 text-[10.5px] font-medium tracking-[0.22em] uppercase backdrop-blur-md transition-all duration-300 cursor-pointer ${
                       isLight
                         ? 'border-[#1c150f]/25 bg-white/40 text-[#1c150f] hover:border-[#1c150f]/60'
                         : 'border-white/20 bg-black/25 text-white/90 hover:border-[#e5c17b] hover:text-[#e5c17b]'
