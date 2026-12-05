@@ -45,15 +45,15 @@ export function Navbar({ isLightHero, cartCount, onOpenCart }: NavbarProps) {
               useDarkText ? 'text-[#1c150f]' : 'text-[#fbf7f0]'
             }`}
           >
-            <span className="font-display-luxury text-lg sm:text-xl tracking-[0.42em] font-medium">
+            <span className="font-display-luxury text-base sm:text-xl tracking-[0.32em] sm:tracking-[0.38em] font-medium">
               {BRAND_INFO.name}
             </span>
             <span
-              className={`text-[10px] tracking-[0.28em] uppercase font-medium opacity-60 transition-opacity group-hover:opacity-100 ${
+              className={`text-[10px] sm:text-[11px] tracking-[0.26em] uppercase font-medium opacity-80 transition-opacity group-hover:opacity-100 ${
                 useDarkText ? 'text-[#7c5c26]' : 'text-[#e3c27e]'
               }`}
             >
-              BD
+              {BRAND_INFO.subName}
             </span>
           </a>
 
@@ -78,7 +78,7 @@ export function Navbar({ isLightHero, cartCount, onOpenCart }: NavbarProps) {
           <div className="flex items-center gap-3 sm:gap-4">
             <a
               href={`https://wa.me/${BRAND_INFO.whatsappNumber}?text=${encodeURIComponent(
-                'Assalamu Alaikum Alfaaz BD! I would like to inquire about your fragrances.'
+                'Assalamu Alaikum Sultans Aroma! I would like to inquire about your fragrances.'
               )}`}
               target="_blank"
               rel="noreferrer"
@@ -146,8 +146,8 @@ export function Navbar({ isLightHero, cartCount, onOpenCart }: NavbarProps) {
           <div className="absolute right-0 top-0 bottom-0 w-72 bg-[#0d090a] border-l border-white/10 p-7 flex flex-col justify-between">
             <div>
               <div className="flex items-center justify-between pb-6 border-b border-white/10">
-                <span className="font-display-luxury text-base tracking-[0.35em] text-[#fbf7f0]">
-                  ALFAAZ BD
+                <span className="font-display-luxury text-sm tracking-[0.3em] text-[#fbf7f0]">
+                  SULTANS AROMA
                 </span>
                 <button
                   type="button"
@@ -174,7 +174,7 @@ export function Navbar({ isLightHero, cartCount, onOpenCart }: NavbarProps) {
             <div className="border-t border-white/10 pt-5 space-y-3 text-xs text-white/60">
               <a
                 href={`https://wa.me/${BRAND_INFO.whatsappNumber}?text=${encodeURIComponent(
-                  'Assalamu Alaikum Alfaaz BD! I would like to inquire about your fragrances.'
+                  'Assalamu Alaikum Sultans Aroma! I would like to inquire about your fragrances.'
                 )}`}
                 target="_blank"
                 rel="noreferrer"

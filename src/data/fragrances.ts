@@ -46,16 +46,15 @@ export interface Fragrance {
 }
 
 export const BRAND_INFO = {
-  name: 'ALFAAZ',
-  fullName: 'Alfaaz BD',
+  name: 'SULTANS',
+  subName: 'AROMA',
+  fullName: 'Sultans Aroma',
   tagline: 'Inspired by Sunnah, expressed in fragrance',
   location: 'Dhaka, Bangladesh',
-  phoneDisplay: '01776-622310',
-  phoneRaw: '+8801776622310',
-  whatsappNumber: '8801776622310',
-  email: 'alfaazbdco@gmail.com',
-  facebook: 'https://www.facebook.com/alfaazbd/',
-  handle: '@alfaazbd',
+  phoneDisplay: '+8801685471304',
+  phoneRaw: '+8801685471304',
+  whatsappNumber: '8801685471304',
+  poweredBy: 'Brainicx',
   deliveryDhaka: 80,
   deliveryOutside: 150,
   freeDeliveryThreshold: 3000,

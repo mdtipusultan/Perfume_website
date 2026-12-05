@@ -51,7 +51,7 @@ export function CollectionSection({
               <span className="italic text-[#e5c17b]">Sunnah</span> Perfumery
             </h2>
             <p className="text-sm sm:text-[15px] text-white/65 font-light leading-relaxed max-w-xl">
-              Each Alfaaz creation is blended in small artisanal batches with
+              Each Sultans Aroma creation is blended in small artisanal batches with
               pure alcohol-free oils and rare resins — crafted for remarkable
               longevity in Dhaka’s climate.
             </p>
@@ -98,7 +98,7 @@ export function CollectionSection({
                 <div className="relative aspect-[16/11] w-full overflow-hidden bg-black">
                   <img
                     src={item.image}
-                    alt={`${item.name} — Alfaaz BD`}
+                    alt={`${item.name} — Sultans Aroma`}
                     className="h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#100b0c] via-transparent to-black/20" />

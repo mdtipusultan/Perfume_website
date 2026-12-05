@@ -193,7 +193,7 @@ export function HeroShowcase({
           >
             <img
               src={fragrance.image}
-              alt={`${fragrance.name} by Alfaaz BD`}
+              alt={`${fragrance.name} by Sultans Aroma`}
               draggable={false}
               className="h-full w-full object-cover object-center pointer-events-none"
             />

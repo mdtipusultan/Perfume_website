@@ -103,7 +103,7 @@ export function ScentFinder({
           </h2>
           <p className="text-sm text-white/60 max-w-lg mx-auto font-light">
             Answer three quiet questions and our digital perfumer will pair you
-            with the Alfaaz creation aligned to your spirit.
+            with the Sultans Aroma creation aligned to your spirit.
           </p>
         </div>
 
@@ -179,7 +179,7 @@ export function ScentFinder({
                 <div className="md:col-span-6 space-y-5">
                   <div className="inline-flex items-center gap-2 text-[10px] tracking-[0.26em] uppercase text-[#e5c17b]">
                     <Check className="h-3.5 w-3.5" />
-                    <span>YOUR ALFAAZ SIGNATURE MATCH</span>
+                    <span>YOUR SULTANS AROMA SIGNATURE MATCH</span>
                   </div>
                   <div>
                     <h3 className="font-serif-luxury text-4xl sm:text-5xl font-light text-[#fbf7f0]">

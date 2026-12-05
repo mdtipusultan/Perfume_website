@@ -58,7 +58,7 @@ export function StorySection() {
             <p className="text-sm sm:text-[15px] leading-relaxed text-white/70 font-light">
               Fragrance in our tradition is far more than adornment — it is a
               gesture of grace, serenity, and quiet dignity. Born in Dhaka,{' '}
-              <span className="text-white font-normal">Alfaaz BD</span> bridges
+              <span className="text-white font-normal">Sultans Aroma</span> bridges
               the sacred heritage of Eastern attar artistry with the crisp
               minimalism of modern haute parfumerie.
             </p>
@@ -70,7 +70,7 @@ export function StorySection() {
                 calm, and remembrance wherever you walk.”
               </p>
               <footer className="text-[10px] tracking-[0.26em] uppercase text-[#e5c17b]/80">
-                THE ALFAAZ ATELIER • DHAKA, BANGLADESH
+                THE SULTANS AROMA ATELIER • DHAKA, BANGLADESH
               </footer>
             </blockquote>
 

@@ -36,7 +36,7 @@ export function FragranceModal({
 
   const activeSize = fragrance.sizes[sizeIdx] ?? fragrance.sizes[0];
   const whatsappUrl = `https://wa.me/${BRAND_INFO.whatsappNumber}?text=${encodeURIComponent(
-    `Assalamu Alaikum Alfaaz BD! I would like to order:\n• ${fragrance.name} (${activeSize.label} ${activeSize.type}) × ${qty}\nTotal: ৳${(activeSize.price * qty).toLocaleString()}`,
+    `Assalamu Alaikum Sultans Aroma! I would like to order:\n• ${fragrance.name} (${activeSize.label} ${activeSize.type}) × ${qty}\nTotal: ৳${(activeSize.price * qty).toLocaleString()}`,
   )}`;
 
   const handleAdd = () => {

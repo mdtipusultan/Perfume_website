@@ -8,7 +8,7 @@ interface GiftSectionProps {
 
 export function GiftSection({ onAddCoffret }: GiftSectionProps) {
   const whatsappGiftLink = `https://wa.me/${BRAND_INFO.whatsappNumber}?text=${encodeURIComponent(
-    `Assalamu Alaikum Alfaaz BD! I would like to order "${GIFT_COFFRET.name}" (৳${GIFT_COFFRET.price.toLocaleString()}) with gift packaging.`,
+    `Assalamu Alaikum Sultans Aroma! I would like to order "${GIFT_COFFRET.name}" (৳${GIFT_COFFRET.price.toLocaleString()}) with gift packaging.`,
   )}`;
 
   return (

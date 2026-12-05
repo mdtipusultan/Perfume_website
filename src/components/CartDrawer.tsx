@@ -58,7 +58,7 @@ export function CartDrawer({
 
   const buildOrderMessage = () => {
     const lines = [
-      'Assalamu Alaikum Alfaaz BD!',
+      'Assalamu Alaikum Sultans Aroma!',
       'I would like to confirm my fragrance order:',
       '',
       ...items.map(
@@ -166,7 +166,7 @@ export function CartDrawer({
                       Your bag is currently empty
                     </p>
                     <p className="text-xs text-white/50 mt-1">
-                      Explore Alfaaz BD’s signature Sunnah-inspired fragrances.
+                      Explore Sultans Aroma’s signature Sunnah-inspired fragrances.
                     </p>
                   </div>
                   <button
